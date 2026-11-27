@@ -1,0 +1,39 @@
+SGA Delmic Azúcar — código de la página
+Grupo 8 · Concepción, Tucumán
+
+Este zip es la página web del sistema (recepción, depósito, producción, merma, ventas y reporte).
+No incluye node_modules: hay que instalar dependencias una vez.
+
+Cómo abrirla en la compu
+1. Instalar Node.js 22 (https://nodejs.org).
+2. Descomprimir esta carpeta.
+3. En esa carpeta, en la terminal:
+     npm install
+     npm run dev
+4. Abrir http://localhost:8080
+
+Qué archivo tocar para el índice del TFI en Inicio
+- src/components/delmic/inicio.tsx
+  Es la pantalla Inicio. Ahí va el bloque navegable con los títulos del TFI
+  para que la profe entre a cada parte.
+
+Otros archivos, por si hace falta
+- src/components/delmic/app.tsx     menú de arriba (Inicio, Recepción, Depósito…)
+- src/components/delmic/cu1.tsx     Recepción
+- src/components/delmic/cu2.tsx     Depósito
+- src/components/delmic/cu3.tsx     Producción
+- src/components/delmic/cu4.tsx     Merma
+- src/components/delmic/cu5.tsx     Ventas
+- src/components/delmic/cu6.tsx     Reporte
+- src/components/delmic/chrome.tsx  botones, tablas y campos
+- src/lib/delmic/store.ts           datos, reglas (FIFO, PIN, stock)
+- src/styles.css                    colores (navy #1E3A8A y azul #2563EB)
+- public/fotos/                     logo y fotos de la planta
+
+Los colores y el texto de la página no hay que rehacerlos: ya están.
+
+Importante
+Esta compañera no puede entrar a editar el enlace publicado
+(yarrow-delta-mist-trail.grok.me) desde acá. Edita este código en su compu.
+Cuando termine, pasale a Valentina el archivo modificado (sobre todo inicio.tsx)
+y se vuelve a subir para que la profe lo vea en el enlace.
